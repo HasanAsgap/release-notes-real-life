@@ -1,0 +1,1 @@
+v3.2.1: fixed the bug where watching just one more episode moved the clock to 3 a.m. and the plot to episode nine. (BUG-2417)
